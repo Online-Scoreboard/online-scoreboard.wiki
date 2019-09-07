@@ -15,6 +15,7 @@ Online Scoreboard is aimed to fill this gap using technology.
 
 * Keep track of all users played games
 * Ability to share the scoreboard with other players to interact with the game scoring
+* Ability to start and end the game so that a scoreboard can potentially last for days or weeks, to allow all the users to leave and return to the online board every time they need to update their scores
 * Ability to generate Tournaments/Challenges with other players to organise events
 * See all the player's scoreboard history in one place
 * Find and interact with friends (other users in the app)
