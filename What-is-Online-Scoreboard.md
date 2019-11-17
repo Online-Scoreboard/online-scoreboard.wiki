@@ -19,6 +19,9 @@ Online Scoreboard is aimed to fill this gap using technology.
 * Ability to generate Tournaments/Challenges with other players to organise events
 * See all the player's scoreboard history in one place
 * Find and interact with friends (other users in the app)
-* Registered members only can interact with the games but the scoreboard can be made publicly visible (see [Tournaments/Challenges section](https://github.com/andreasonny83/online-scoreboard/wiki/Features) to understand a practical example)
+* Registered members only can interact with the games but the scoreboard can be made publicly visible (see [Tournaments/Challenges section](https://github.com/andreasonny83/online-scoreboard/wiki/Tournaments) for more information
 * Ability to generate charts and statistics with users information
 
+## Features
+
+* See the [Features section](https://github.com/andreasonny83/online-scoreboard/wiki/Features)
